@@ -1,0 +1,121 @@
+@import url("https://fonts.googleapis.com/css2?family=poppins:wght@300;400;500;600;700;800;900;&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Oswald';
+}
+
+body{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: #111828;
+  gap: 25px;
+}
+
+
+.informacion{
+  width: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.informacion h1{
+  font-size: 26px;
+  color: white;
+}
+
+.titulo{
+  display: flex;
+  gap: 4px;
+}
+
+.titulo h2{
+  font-size: 15px;
+  color: #939EA4;
+}
+
+.titulo h3{
+  font-size: 14px;
+  color: #FACC16;
+}
+
+
+.formulario{
+  width: 358px;
+  height: 368px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-color: #202938;
+  box-shadow: 0px 0px 5px 6px rgba(0, 0, 0, 0.099);
+  border: 0.02px solid #939EA4;
+  border-radius: 6px;
+}
+
+.informacion_for{
+  width: 326px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  margin-bottom: 50px;
+}
+
+.informacion_for h2{
+  font-size: 20px;
+  color: white;
+}
+
+.informacion_for h3{
+  font-size: 13px;
+  color: #939EA4;
+}
+
+.info{
+  width: 324px;
+  height: 80px;
+  display: flex;
+  flex-direction: column;  
+  gap: 2px;
+}
+
+.info label{
+  color: white;
+  font-size: 14px;
+}
+
+.info input{
+  width: 324px;
+  height: 34px;
+  background-color: #384152;
+  color: white;
+  outline: none;
+  border-radius: 5px;
+  border: none;
+  padding: 5px;
+}
+
+.boton{
+  width: 324px;
+  height: 34px;
+  background-color: #FACC16;
+  border: none;
+  border-radius: 5px;
+  color: #111828;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.boton:hover{
+  background-color: #cca611;
+  cursor: pointer;
+}

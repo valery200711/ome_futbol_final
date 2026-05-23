@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Oswald';
+}
+
+body {
+    background-color: #111828;
+    color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+form {
+    height: 600px;
+    background-color: #2a3b5c;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+}
+
+h1 {
+    color: #e0a800;
+}
+
+.nombre{
+    text-align: center;
+}
+
+label {
+    display: block;
+    text-align: left;
+    color: white;
+}
+
+input[type="number"],
+input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #1c263e;
+    color: #f5f5f5;
+    font-size: 14px;
+}
+
+input[type="number"]::placeholder,
+input[type="text"]::placeholder {
+    color: #999;
+}
+
+input[type="submit"] {
+    background-color: #e0a800;
+    color: #1c263e;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #f0b924;
+}
+
+.error {
+    color: #f0b924;
+    background-color: #1c263e;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.informacion {
+    margin-bottom: 15px;
+}
+
+.botones {
+    margin-top: 20px;
+}
+
+a {
+    width: 100px;
+    height: 35px;
+    display: inline-block;
+    background-color: #e0a800;
+    color: #1c263e;
+    border-radius: 5px;
+    text-decoration: none;
+    text-align: center;
+    padding: 4px;
+    gap: 5px;
+}
+
+a:hover {
+    background-color: #f0b924;
+}
+
+.admin svg {
+    fill: #e0a800;
+    transition: fill 0.3s ease;
+}
+
+.admin svg:hover {
+    fill: #f0b924;
+}

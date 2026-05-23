@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Oswald';
+}
+
+body {
+    background-color: #111828;
+    color: white; /* Color de texto */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+section.seccion2 {
+    background-color: #1c263e; /* Fondo oscuro */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 90%;
+    max-width: 1200px;
+}
+
+h3 {
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+thead th {
+    background-color: #4a5568; /* Azul grisáceo oscuro */
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+tbody td {
+    background-color: #2c3e50; /* Azul grisáceo intermedio */
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #34495e; /* Alterna el color de las filas */
+}
+
+img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    background-color: #e0a800; /* Amarillo */
+    padding: 8px 12px;
+    border-radius: 5px;
+    margin-right: 10px;
+    display: inline-block;
+}
+
+a:hover {
+    background-color: #ad8200; /* Amarillo más oscuro */
+}
+
+a.editar {
+    background-color: #4a5568; /* Botón editar en gris oscuro */
+}
+
+a.editar:hover {
+    background-color: #2c3e50;
+}
+
+a.estadisticas {
+    background-color: #1c2833; /* Azul más oscuro para estadísticas */
+}
+
+a.estadisticas:hover {
+    background-color: #111828;
+}
+
+a.eliminar {
+    background-color: #e74c3c; /* Rojo para eliminar */
+}
+
+a.eliminar:hover {
+    background-color: #c0392b; /* Rojo más oscuro */
+}
+
+.botones {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.botones a {
+    flex: 1;
+    text-align: center;
+    margin: 0 5px;
+}

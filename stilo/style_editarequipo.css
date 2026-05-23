@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: url(../img/blob-scene-haikei.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white; /* Color de texto */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+form.formulario {
+    background-color: #1c263e;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 400px;
+}
+
+h1 {
+    color: white; /* Azul grisáceo oscuro */
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.informacion {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: white; /* Azul grisáceo oscuro */
+}
+
+input[type="text"],
+input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    outline: none;
+    background-color: #4a5568;
+    color: white;
+}
+
+.boton {
+    background-color: #e0a800; /* Amarillo */
+    color: #212327;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+}
+
+.boton:hover {
+    background-color: #ad8200; /* Amarillo más oscuro al pasar el mouse */
+}
+
+p.error {
+    color: #e74c3c; /* Rojo para mensajes de error */
+    text-align: center;
+}
+
+.botones {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.botones a {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #111828; /* Azul grisáceo oscuro */
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+.botones a:hover {
+    background-color: #1c2833; /* Azul más oscuro al pasar el mouse */
+}
+
+.admin {
+    background-color: #e0a800; /* Amarillo */
+}
+
+.admin:hover {
+    background-color: #a57c00; /* Amarillo más oscuro al pasar el mouse */
+}

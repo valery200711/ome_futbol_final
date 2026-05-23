@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Oswald';
+}
+
+body {
+    background-color: #111828;
+    color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    gap: 100px;
+}
+
+section {
+    margin: 20px 0;
+}
+
+h1, h3 {
+    color: #e0a800;
+    text-align: center;
+}
+
+.tabla{
+    min-width: 500px;
+    min-height: 150px;
+    position: relative;
+    right: 700px;
+    bottom: 150px;
+}
+
+.tabla1{
+    min-width: 500px;
+    min-height: 150px;
+    position: relative;
+    left: 800px;
+    bottom: 170px;
+}
+
+/* Estilos para la tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #2a3b5c;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    margin-bottom: 20px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #717171;
+    font-size: 14px;
+}
+
+th {
+    background-color: #374a6e;
+    color: #e0a800;
+}
+
+td {
+    background-color: #2a3b5c;
+    color: #f5f5f5;
+    border-radius: 5px;
+}
+
+tr:hover td {
+    background-color: #3c4e71;
+}
+
+.boton{
+    position: absolute;
+    right: 1000px;
+}
+.botones{
+    position: absolute;
+    right: 770px;
+}
+
+.boton a, .bot a, .botones a {
+    display: inline-block;
+    padding: 10px 15px;
+    margin: 5px;
+    background-color: #e0a800;
+    color: #1c263e;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.boton a:hover, .bot a:hover, .botones a:hover {
+    background-color: #f0b924;
+}
+
+.boton, .botones {
+    text-align: center;
+}
+
+/* Sombra para contenedores principales */
+.tabla1, .tabla {
+    background-color: #2a3b5c;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.i, .titulo2 {
+    margin-bottom: 10px;
+}
+
+.eliminar svg, .admin svg {
+    fill: #ff0000;
+    transition: fill 0.3s ease;
+}
+
+.eliminar svg:hover, .admin svg:hover {
+    fill: #ff0000;
+}
+
+.editar{
+    color: white;
+}
